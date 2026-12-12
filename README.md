@@ -16,6 +16,8 @@ A lightweight, AMOLED-dark To-Do List and Reminders Progressive Web App (PWA) bu
 - **CSS3** – Flexbox layout, CSS variables (`:root`), and dark-mode styling
 - **JavaScript (ES6)** – DOM manipulation, `localStorage`, `setInterval` reminder checks, and Service Worker registration
 
+**Live Demo:** https://smruti1100.github.io/todo-app/
+
 ## Project Structure
 
 ```text
