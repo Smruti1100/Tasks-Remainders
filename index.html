@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasks & Reminders</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#000000" />
+</head>
+<body>
+  <main class="app-container">
+    <header>
+      <h1>Tasks & Reminders</h1>
+      <p id="task-count">0 pending</p>
+    </header>
+
+    <!-- Input area for task name + optional reminder time -->
+    <div class="input-row">
+      <input type="text" id="task-input" placeholder="Add a new task..." autocomplete="off" />
+      <input type="time" id="time-input" title="Optional reminder time" />
+      <button id="add-btn">Add</button>
+    </div>
+
+    <!-- JavaScript injects <li> items inside this <ul> -->
+    <ul id="task-list"></ul>
+
+    <p id="empty-msg">No tasks yet. Add one above!</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
